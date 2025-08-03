@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB0A425-0C76-4F8B-87AD-5C582745820F}|PROYECTO FINAL\\PROYECTO FINAL.csproj|C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\proyecto final\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB0A425-0C76-4F8B-87AD-5C582745820F}|PROYECTO FINAL\\PROYECTO FINAL.csproj|solutionrelative:proyecto final\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB0A425-0C76-4F8B-87AD-5C582745820F}|PROYECTO FINAL\\PROYECTO FINAL.csproj|C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\proyecto final\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AAB0A425-0C76-4F8B-87AD-5C582745820F}|PROYECTO FINAL\\PROYECTO FINAL.csproj|solutionrelative:proyecto final\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB0A425-0C76-4F8B-87AD-5C582745820F}|PROYECTO FINAL\\PROYECTO FINAL.csproj|C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\proyecto final\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB0A425-0C76-4F8B-87AD-5C582745820F}|PROYECTO FINAL\\PROYECTO FINAL.csproj|solutionrelative:proyecto final\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB0A425-0C76-4F8B-87AD-5C582745820F}|PROYECTO FINAL\\PROYECTO FINAL.csproj|C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\proyecto final\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB0A425-0C76-4F8B-87AD-5C582745820F}|PROYECTO FINAL\\PROYECTO FINAL.csproj|solutionrelative:proyecto final\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB0A425-0C76-4F8B-87AD-5C582745820F}|PROYECTO FINAL\\PROYECTO FINAL.csproj|c:\\users\\usuario x32\\onedrive\\desktop\\practica 5\\proyecto final\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AAB0A425-0C76-4F8B-87AD-5C582745820F}|PROYECTO FINAL\\PROYECTO FINAL.csproj|solutionrelative:proyecto final\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB0A425-0C76-4F8B-87AD-5C582745820F}|PROYECTO FINAL\\PROYECTO FINAL.csproj|C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\proyecto final\\frmmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB0A425-0C76-4F8B-87AD-5C582745820F}|PROYECTO FINAL\\PROYECTO FINAL.csproj|solutionrelative:proyecto final\\frmmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAB0A425-0C76-4F8B-87AD-5C582745820F}|PROYECTO FINAL\\PROYECTO FINAL.csproj|C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\proyecto final\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAB0A425-0C76-4F8B-87AD-5C582745820F}|PROYECTO FINAL\\PROYECTO FINAL.csproj|solutionrelative:proyecto final\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 130,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmMain.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\PROYECTO FINAL\\FrmMain.Designer.cs",
+              "RelativeDocumentMoniker": "PROYECTO FINAL\\FrmMain.Designer.cs",
+              "ToolTip": "C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\PROYECTO FINAL\\FrmMain.Designer.cs",
+              "RelativeToolTip": "PROYECTO FINAL\\FrmMain.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T02:52:11.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\PROYECTO FINAL\\Program.cs",
+              "RelativeDocumentMoniker": "PROYECTO FINAL\\Program.cs",
+              "ToolTip": "C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\PROYECTO FINAL\\Program.cs",
+              "RelativeToolTip": "PROYECTO FINAL\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T02:48:45.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmMain.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\PROYECTO FINAL\\FrmMain.cs",
+              "RelativeDocumentMoniker": "PROYECTO FINAL\\FrmMain.cs",
+              "ToolTip": "C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\PROYECTO FINAL\\FrmMain.cs",
+              "RelativeToolTip": "PROYECTO FINAL\\FrmMain.cs",
+              "ViewState": "AgIAADIBAAAgY2ZmZqYnwFABAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T02:03:11.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmMain.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\PROYECTO FINAL\\FrmMain.cs",
+              "RelativeDocumentMoniker": "PROYECTO FINAL\\FrmMain.cs",
+              "ToolTip": "C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\PROYECTO FINAL\\FrmMain.cs [Dise\u00F1o]",
+              "RelativeToolTip": "PROYECTO FINAL\\FrmMain.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T01:56:03.81Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\PROYECTO FINAL\\Form1.cs",
+              "RelativeDocumentMoniker": "PROYECTO FINAL\\Form1.cs",
+              "ToolTip": "C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\PROYECTO FINAL\\Form1.cs",
+              "RelativeToolTip": "PROYECTO FINAL\\Form1.cs",
+              "ViewState": "AgIAABIAAACAZGZmZqYswC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T01:52:25.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Empleado.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\PROYECTO FINAL\\Empleado.cs",
+              "RelativeDocumentMoniker": "PROYECTO FINAL\\Empleado.cs",
+              "ToolTip": "C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\PROYECTO FINAL\\Empleado.cs",
+              "RelativeToolTip": "PROYECTO FINAL\\Empleado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T01:49:49.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\PROYECTO FINAL\\Form1.cs",
+              "RelativeDocumentMoniker": "PROYECTO FINAL\\Form1.cs",
+              "ToolTip": "C:\\Users\\USUARIO X32\\OneDrive\\Desktop\\practica 5\\PROYECTO FINAL\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "PROYECTO FINAL\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T01:42:56.171Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
